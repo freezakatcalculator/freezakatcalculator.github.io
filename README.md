@@ -11,3 +11,4 @@ A free, single-page Zakat calculator. Add cash, gold, silver, business assets an
 Live site: https://freezakatcalculator.github.io/
 
 This calculator gives an estimate only. Please verify your Zakat with a qualified scholar.
+
